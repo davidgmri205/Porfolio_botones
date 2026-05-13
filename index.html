@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portafolio - Diseñador Web</title>
+</head>
+<body>
+    <header class="main-header">
+        <div class="container flex">
+            <img src="img/image (1).png" alt="Logo personal" class="logo">
+            <h1>Mi Portafolio de Diseño Web</h1>
+            <p>Bienvenido a mi espacio de trabajo y creatividad</p>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="flex">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio" class="section-padding">
+        <div class="container flex-profile">
+            <div class="text-content">
+                <h2>Acerca de Mí</h2>
+                <p>Soy un diseñador web apasionado por crear experiencias digitales únicas y funcionales. Con años de experiencia en diseño de interfaces, desarrollo web y conceptualización de proyectos creativos, he tenido el privilegio de trabajar con empresas y clientes de diversas industrias.</p>
+            </div>
+            <div class="image-content">
+                <img src="img/image (2).png" alt="Fotografía de perfil del diseñador" class="profile-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="section-padding">
+    <div class="container">
+        <h2>Mis Trabajos</h2>
+
+        <!-- NUEVA FILA DE BOTONES DE FILTRADO -->
+        <div class="filter-buttons" style="text-align: center; margin-bottom: 20px;">
+            <button class="btn-filter active" data-filter="todos">Todos</button>
+            <button class="btn-filter" data-filter="web">Web</button>
+            <button class="btn-filter" data-filter="cursos">Cursos</button>
+        </div>
+
+        <div class="grid-projects">
+            <!-- Proyecto 1: Web -->
+            <article class="project-card" data-categoria="web">
+                <h3>Proyecto 1: Sitio Web de E-commerce</h3>
+                <img src="img/image (3).png" alt="Sitio web de tienda online con diseño moderno">
+                <p>Diseño y desarrollo de una plataforma de e-commerce...</p>
+            </article>
+
+            <!-- Proyecto 2: Web -->
+            <article class="project-card" data-categoria="web">
+                <h3>Proyecto 2: Aplicación Web de Gestión</h3>
+                <img src="img/image (4).png" alt="Dashboard de aplicación web para gestión de proyectos">
+                <p>Interfaz de una aplicación web para gestión de tareas...</p>
+            </article>
+
+            <!-- Proyecto 3: Web -->
+            <article class="project-card" data-categoria="web">
+                <h3>Proyecto 3: Sitio Web Corporativo</h3>
+                <img src="img/image (5).png" alt="Página principal de sitio web corporativo">
+                <p>Desarrollo del sitio web de una empresa de consultoría...</p>
+            </article>
+
+            <!-- Proyecto 4: Web -->
+            <article class="project-card" data-categoria="web">
+                <h3>Proyecto 4: Blog Personal</h3>
+                <img src="img/image (6).png" alt="Interfaz de blog personal con artículos">
+                <p>Diseño de un blog personal limpio y accesible...</p>
+            </article>
+
+            <!-- Proyecto 5: Cursos -->
+            <article class="project-card" data-categoria="cursos">
+                <h3>Proyecto 5: Landing Page</h3>
+                <img src="img/image (8).png" alt="Landing page de campaña de marketing">
+                <p>Landing page efectiva para campaña de marketing...</p>
+            </article>
+
+            <!-- Proyecto 6: Cursos -->
+            <article class="project-card" data-categoria="cursos">
+                <h3>Proyecto 6: Portal de Educación Online</h3>
+                <img src="img/image (9).png" alt="Plataforma de cursos online">
+                <p>Portal educativo con gestión de cursos, videos...</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+    <section id="contacto" class="section-padding">
+        <div class="container">
+            <h2>Contacto</h2>
+            <p>¿Te interesa colaborar conmigo en tu proyecto? Puedes contactarme a través de los siguientes medios:</p>
+            <div class="contact-wrapper flex">
+                <div class="contact-info">
+                    <h3>Información de Contacto</h3>
+                    <ul class="contact-list">
+                        <li>
+                            <img src="img/nuevo-correo-electronico.png" alt="Icono email" class="icon">
+                            <strong>Correo Electrónico:</strong> <a href="mailto:contacto@diseñoweb.es">contacto@diseñoweb.es</a>
+                        </li>
+                        <li>
+                            <img src="img/llamar.png" alt="Icono teléfono" class="icon">
+                            <strong>Teléfono:</strong> +34 123 456 789
+                        </li>
+                        <li>
+                            <img src="img/pasador-de-ubicacion.png" alt="Icono ubicación" class="icon">
+                            <strong>Ubicación:</strong> España
+                        </li>
+                        <li>
+                            <img src="img/linkedin.png" alt="Icono LinkedIn" class="icon">
+                            <strong>LinkedIn:</strong> <a href="https://linkedin.com">Perfil de LinkedIn</a>
+                        </li>
+                        <li>
+                            <img src="img/github.png" alt="Icono GitHub" class="icon">
+                            <strong>GitHub:</strong> <a href="https://github.com">Perfil de GitHub</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="contact-form">
+                    <h3>Formulario de Contacto Rápido</h3>
+                    <form action="mailto:contacto@diseñoweb.es" method="POST" enctype="text/plain">
+                        <fieldset>
+                            <legend>Envíame un mensaje</legend>
+                            <label for="nombre">Nombre:</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                            <label for="email">Correo Electrónico:</label>
+                            <input type="email" id="email" name="email" required>
+                            <label for="asunto">Asunto:</label>
+                            <input type="text" id="asunto" name="asunto" required>
+                            <label for="mensaje">Mensaje:</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                            <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                        </fieldset>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2026 Portafolio de Diseño Web. Todos los derechos reservados.</p>
+            <p>Hecho con pasión por crear experiencias digitales increíbles</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
